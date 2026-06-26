@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AdvancedJsonSerialization/AdvancedJsonSerialization.csproj" />
+  <Project Path="LibAdvancedJsonSerialization/LibAdvancedJsonSerialization.csproj" />
+</Solution>
